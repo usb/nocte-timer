@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.nocte.Timer</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <update_contact>boban.spiroski@nocte.org</update_contact>
+  <name>Timer</name>
+  <summary>Set timers and get notified when they end</summary>
+  <description>
+    <p>A timer for GNOME written in C with GTK 4 and libadwaita.</p>
+  </description>
+  <launchable type="desktop-id">org.nocte.Timer.desktop</launchable>
+  <url type="homepage">https://nocte.org/timer</url>
+  <url type="bugtracker">https://github.com/usb/nocte-timer/issues</url>
+  <url type="vcs-browser">https://github.com/usb/nocte-timer</url>
+  <developer id="org.nocte">
+    <name translate="no">Boban Spiroski</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-13"/>
+  </releases>
+</component>

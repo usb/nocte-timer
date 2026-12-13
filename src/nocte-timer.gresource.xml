@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<gresources>
+  <gresource prefix="/org/nocte/Timer">
+    <file preprocess="xml-stripblanks">nocte-timer-window.ui</file>
+    <file preprocess="xml-stripblanks">shortcuts-dialog.ui</file>
+    <file>style.css</file>
+    <file>org.nocte.Timer.metainfo.xml</file>
+    <file alias="icons/scalable/apps/org.nocte.Timer.svg" preprocess="xml-stripblanks">icons/org.nocte.Timer.svg</file>
+  </gresource>
+</gresources>

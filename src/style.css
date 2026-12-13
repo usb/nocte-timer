@@ -1,0 +1,19 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+/* Loaded by AdwApplication from the resource base path. */
+
+.timer-digit > text,
+.timer-separator {
+  font-size: 2.5em;
+  font-weight: 300;
+}
+
+/* The width of the text follows its font size only from here: two digits. */
+.timer-digit > text {
+  min-width: 1.4em;
+}
+
+.timer-countdown {
+  font-size: 4em;
+  font-weight: 300;
+}

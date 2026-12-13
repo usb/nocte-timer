@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Timer
+Comment=Set timers and get notified when they end
+# Translators: Search terms to find this application. Do NOT translate or localize the semicolons. The list MUST also end with a semicolon.
+Keywords=timer;countdown;
+Exec=nocte-timer
+Icon=org.nocte.Timer
+Terminal=false
+Type=Application
+Categories=GTK;Utility;
+StartupNotify=true
+DBusActivatable=true

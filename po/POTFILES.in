@@ -1,0 +1,7 @@
+# Files with translatable strings, relative to the project root.
+data/org.nocte.Timer.desktop.in
+data/org.nocte.Timer.gschema.xml
+data/org.nocte.Timer.metainfo.xml.in
+src/nocte-timer-application.c
+src/nocte-timer-window.ui
+src/shortcuts-dialog.ui

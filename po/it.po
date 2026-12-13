@@ -1,0 +1,162 @@
+# Italian translation for nocte-timer.
+# Copyright (C) 2026 Boban Spiroski
+# This file is distributed under the same license as the nocte-timer package.
+# Boban Spiroski, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: nocte-timer\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-13 20:10+0100\n"
+"PO-Revision-Date: 2026-12-13 19:34+0100\n"
+"Last-Translator: Boban Spiroski\n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/org.nocte.Timer.desktop.in:2 data/org.nocte.Timer.metainfo.xml.in:7
+#: src/nocte-timer-window.ui:7
+msgid "Timer"
+msgstr "Timer"
+
+#: data/org.nocte.Timer.desktop.in:3 data/org.nocte.Timer.metainfo.xml.in:8
+msgid "Set timers and get notified when they end"
+msgstr "Imposta dei timer e ricevi una notifica alla scadenza"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons. The list MUST also end with a semicolon.
+#: data/org.nocte.Timer.desktop.in:5
+msgid "timer;countdown;"
+msgstr "timer;countdown;conto alla rovescia;"
+
+#: data/org.nocte.Timer.gschema.xml:7
+msgid "Window width"
+msgstr "Larghezza finestra"
+
+#: data/org.nocte.Timer.gschema.xml:8
+msgid "The width of the main window, in pixels."
+msgstr "La larghezza della finestra principale, in pixel."
+
+#: data/org.nocte.Timer.gschema.xml:12
+msgid "Window height"
+msgstr "Altezza finestra"
+
+#: data/org.nocte.Timer.gschema.xml:13
+msgid "The height of the main window, in pixels."
+msgstr "L'altezza della finestra principale, in pixel."
+
+#: data/org.nocte.Timer.gschema.xml:17
+msgid "Window maximized"
+msgstr "Finestra massimizzata"
+
+#: data/org.nocte.Timer.gschema.xml:18
+msgid "Whether the main window is maximized."
+msgstr "Indica se la finestra principale è massimizzata."
+
+#: data/org.nocte.Timer.gschema.xml:23
+msgid "Last duration"
+msgstr "Ultima durata"
+
+#: data/org.nocte.Timer.gschema.xml:24
+msgid "The duration of the last timer started, in seconds."
+msgstr "La durata dell'ultimo timer avviato, in secondi."
+
+#: data/org.nocte.Timer.metainfo.xml.in:10
+msgid "A timer for GNOME written in C with GTK 4 and libadwaita."
+msgstr "Un timer per GNOME scritto in C con GTK 4 e libadwaita."
+
+#: src/nocte-timer-application.c:52
+msgid "translator-credits"
+msgstr "Boban Spiroski"
+
+#: src/nocte-timer-application.c:204
+msgid "Timers keep running after the window is closed"
+msgstr "I timer continuano anche dopo la chiusura della finestra"
+
+#: src/nocte-timer-application.c:249
+msgid "A timer is running"
+msgstr "Un timer è in corso"
+
+#: src/nocte-timer-application.c:257
+msgid "Timer running"
+msgstr "Timer in corso"
+
+#: src/nocte-timer-application.c:257
+msgid "Timer paused"
+msgstr "Timer in pausa"
+
+#: src/nocte-timer-application.c:257
+msgid "Timer finished"
+msgstr "Timer terminato"
+
+#: src/nocte-timer-application.c:297
+msgid "Time’s Up"
+msgstr "Tempo scaduto"
+
+#. No default action: clicking the notification activates the application,
+#. * which opens the window.
+#: src/nocte-timer-application.c:301
+msgid "The timer has finished"
+msgstr "Il timer è terminato"
+
+#: src/nocte-timer-window.ui:18
+msgid "Main Menu"
+msgstr "Menu principale"
+
+#: src/nocte-timer-window.ui:182
+msgid "hours"
+msgstr "ore"
+
+#: src/nocte-timer-window.ui:195
+msgid "minutes"
+msgstr "minuti"
+
+#: src/nocte-timer-window.ui:208
+msgid "seconds"
+msgstr "secondi"
+
+#: src/nocte-timer-window.ui:223
+msgid "_Start"
+msgstr "_Avvia"
+
+#: src/nocte-timer-window.ui:281
+msgid "_Pause"
+msgstr "_Pausa"
+
+#: src/nocte-timer-window.ui:299
+msgid "_Resume"
+msgstr "_Riprendi"
+
+#: src/nocte-timer-window.ui:318
+msgid "_Restart"
+msgstr "_Ricomincia"
+
+#: src/nocte-timer-window.ui:337
+msgid "_Reset"
+msgstr "_Azzera"
+
+#: src/nocte-timer-window.ui:359
+msgid "_Keyboard Shortcuts"
+msgstr "Scorciatoie da _tastiera"
+
+#: src/nocte-timer-window.ui:363
+msgid "_About Timer"
+msgstr "_Informazioni su Timer"
+
+#: src/shortcuts-dialog.ui:9
+msgid "General"
+msgstr "Generale"
+
+#: src/shortcuts-dialog.ui:12
+msgid "Show Shortcuts"
+msgstr "Mostra scorciatoie"
+
+#: src/shortcuts-dialog.ui:18
+msgid "Close Window"
+msgstr "Chiudi finestra"
+
+#: src/shortcuts-dialog.ui:24
+msgid "Quit"
+msgstr "Esci"

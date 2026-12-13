@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!--
+  The D-Bus API of Timer, version 1.
+
+  The application exports an org.freedesktop.DBus.ObjectManager at
+  /org/nocte/Timer on the bus name org.nocte.Timer, with one object per timer
+  under /org/nocte/Timer/timers/. Today there is a single timer,
+  /org/nocte/Timer/timers/1.
+
+  Compatible additions keep this interface; an incompatible change would
+  create org.nocte.Timer2.
+-->
+<node>
+  <!--
+    org.nocte.Timer1.Timer:
+    A countdown timer.
+
+    Errors:
+    org.nocte.Timer1.Error.WrongState: the command does not apply to the
+      timer's current state, e.g. Pause on a timer that is not running.
+    org.nocte.Timer1.Error.InvalidDuration: the duration is out of range.
+  -->
+  <interface name="org.nocte.Timer1.Timer">
+    <!--
+      Start:
+      @duration: the length of the timer, in seconds, from 1 to 359999.
+
+      Sets the duration and starts a timer that is idle or finished.
+    -->
+    <method name="Start">
+      <arg name="duration" type="u" direction="in"/>
+    </method>
+
+    <!-- Pause: Pauses a running timer. -->
+    <method name="Pause"/>
+
+    <!-- Resume: Resumes a paused timer. -->
+    <method name="Resume"/>
+
+    <!-- Reset: Stops the timer and makes it idle, whatever its state. -->
+    <method name="Reset"/>
+
+    <!-- Duration: The length of the timer, in seconds. -->
+    <property name="Duration" type="u" access="read"/>
+
+    <!-- State: "idle", "running", "paused" or "finished". -->
+    <property name="State" type="s" access="read"/>
+
+    <!--
+      Deadline:
+      While the timer runs, its end time in microseconds since the Unix
+      epoch; 0 otherwise. Clients compute the time left from it: it is not
+      published every second.
+    -->
+    <property name="Deadline" type="t" access="read"/>
+
+    <!--
+      Remaining:
+      The seconds left, updated only when the state changes: exact while the
+      timer is idle, paused or finished. While it runs, use Deadline.
+    -->
+    <property name="Remaining" type="u" access="read"/>
+
+    <!-- Finished: Emitted when a running timer reaches its deadline. -->
+    <signal name="Finished"/>
+  </interface>
+</node>
