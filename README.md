@@ -26,13 +26,21 @@ directory, so the app runs without being installed.
 
 ## Tests
 
-The tests validate the desktop entry, the AppStream metainfo and the GSettings
-schema. They need `desktop-file-validate`, `appstreamcli` and
+The unit tests, in `tests/`, cover the timer model and the D-Bus API: the
+rules of the commands, the countdown, the notifications, the expiry, and that
+every object is released. The D-Bus tests check the names and types a client
+sees on a private session bus, against `data/org.nocte.Timer1.xml`. They run on
+the real clock and take about 15 seconds.
+
+Other tests validate the desktop entry, the AppStream metainfo and the
+GSettings schema. They need `desktop-file-validate`, `appstreamcli` and
 `glib-compile-schemas` (on Fedora: the `desktop-file-utils`, `appstream` and
-`glib2` packages); when a tool is missing, its test is left out.
+`glib2` packages). The D-Bus tests need `dbus-daemon` (the `dbus-daemon`
+package). When a tool is missing, its test is left out.
 
 ```sh
 meson test -C _build
+meson test -C _build --suite unit   # only the unit tests
 ```
 
 ## Translations

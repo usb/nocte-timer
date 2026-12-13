@@ -14,6 +14,7 @@ i18n = import('i18n')
 
 subdir('data')
 subdir('src')
+subdir('tests')
 subdir('po')
 
 gnome.post_install(
